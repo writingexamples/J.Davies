@@ -1,6 +1,6 @@
 <br>
 
-### J. Davies
+**J. Davies**
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
 
@@ -9,7 +9,7 @@
 <br>
 <br>
 
-### New Writing
+**New Writing**
 
 _[Title Hotlinked](./path-to-piece.md): Subtitle in italics_, Month 2027.
 
