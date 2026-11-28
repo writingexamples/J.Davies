@@ -2,6 +2,8 @@
 
 <h3>J. Davies</h3>
 
+<p style="font-size: 24px; font-weight: bold;">J. Davies</p> 
+
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
 
 **Present:** Bachelor of International Security Studies, Australian National University.
