@@ -1,3 +1,4 @@
+<br>
 ### J. Davies
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
