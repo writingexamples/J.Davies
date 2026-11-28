@@ -1,4 +1,4 @@
-## A. Name
+### A. Name
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
 
