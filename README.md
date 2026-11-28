@@ -2,7 +2,7 @@
 
 <h3>J. Davies</h3>
 
-**<big><big>J. Davies</big></big>**
+<p class="name-title">J. Davies</p>
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
 
