@@ -1,4 +1,4 @@
-## A. Name Writing Portfolio
+## A. Name Portfolio
 <br>
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
@@ -6,7 +6,7 @@
 **Present**: Bachelor of International Security Studies, Australian National University.
 
 <br>
-**New Writing:**
+## New Writing
 
 2027 Month
 <br>
