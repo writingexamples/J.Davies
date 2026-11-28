@@ -2,6 +2,7 @@
 <br>
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
+
 **Present**: Bachelor of International Security Studies, Australian National University.
 <br>
 
