@@ -1,7 +1,5 @@
 <br>
 
-<h3>J. Davies</h3>
-
 <p class="name-title">J. Davies</p>
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
@@ -11,7 +9,7 @@
 <br>
 <br>
 
-<h3>New Writing</h3>
+<p class="name-title">New Writing</p>
 
 _[Title Hotlinked](./path-to-piece.md): Subtitle in italics_, Month 2027.
 
