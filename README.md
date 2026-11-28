@@ -6,11 +6,10 @@
 **Present**: Bachelor of International Security Studies, Australian National University.
 
 <br>
-## New Writing
 
-2027 Month
+### New Writing
+
 <br>
-_[Title Hotlinked](./path-to-piece.md): Subtitle in italics_
+_[Title Hotlinked](./path-to-piece.md): Subtitle in italics_, Month 2027.
 
-2027 Month
-_[Title Hotlinked](./path-to-piece.md): Subtitle in italics_
+_[Title Hotlinked](./path-to-piece.md): Subtitle in italics_, Month 2027.
