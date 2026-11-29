@@ -9,7 +9,6 @@
 **Areas of Interest:** National Security and Defence.
 
 <br>
-<br>
 
 <p class="name-title">New Writing</p>
 
