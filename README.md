@@ -10,7 +10,6 @@
 
 <br>
 <br>
-<br>
 
 <p class="name-title">New Writing</p>
 
