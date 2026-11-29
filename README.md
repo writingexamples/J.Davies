@@ -6,7 +6,7 @@
 
 **Present:** Bachelor of International Security Studies, Australian National University.
 
-**Areas of Interest:** National Security and Defence.
+**Areas of Interest:** Security and Defence.
 
 <br>
 
