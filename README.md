@@ -4,7 +4,7 @@
 
 **2006–2026:** Writing, digital strategy and stakeholder communications.
 
-**2027+:** Bachelor of International Security Studies, Australian National University.
+**2027 onward:** Bachelor of International Security Studies, Australian National University.
 
 **Areas of Interest:** Security and Defence.
 
