@@ -2,9 +2,9 @@
 
 <p class="name-title">J. Davies</p>
 
-**Past:** Twenty years of writing, digital strategy and stakeholder communications.
+**2006–2026:** Writing, digital strategy and stakeholder communications.
 
-**Present:** Bachelor of International Security Studies, Australian National University.
+**2027+:** Bachelor of International Security Studies, Australian National University.
 
 **Areas of Interest:** Security and Defence.
 
