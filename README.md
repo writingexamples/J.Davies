@@ -10,7 +10,6 @@
 
 <br>
 
-<p class="name-title">New Writing</p>
 
 _[Title Hotlinked](./path-to-piece.md): Subtitle in italics_, Month 2027.
 
