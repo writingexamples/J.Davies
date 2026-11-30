@@ -8,7 +8,7 @@
 
 **From 2027:** Bachelor of International Security Studies, Australian National University.
 
-**Areas of Interest:** Security and Defence.
+**Areas of interest:** Security and Defence.
 
 <br>
 
