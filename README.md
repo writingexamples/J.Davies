@@ -3,7 +3,6 @@
 <p class="name-title">J. Davies</p>
 
 <br>
-<br>
 
 **2006 to 2026:** Writing, digital strategy and stakeholder communications.
 
