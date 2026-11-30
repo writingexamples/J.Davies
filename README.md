@@ -1,6 +1,5 @@
 <br>
 
-<p class="name-title">J. Davies</p>
 
 **Past:** Twenty years of writing, digital strategy and stakeholder communications.
 
