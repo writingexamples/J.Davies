@@ -3,11 +3,12 @@
 
 @import "{{ site.theme }}";
 
-.markdown-body > h1:first-child a {
-  color: #000000;
+.markdown-body > h1:first-child {
+  display: none;
 }
 
 .name-title {
+  color: #000000;
   font-size: 24px;
   font-weight: bold;
 }
