@@ -4,7 +4,7 @@
 
 <br>
 
-**2006 to 2026:** Digital strategy, written and visual communication, and stakeholder communications.
+**2006 to 2026:** Digital strategy, written and visual communication, and executive and stakeholder communications.
 
 **From 2027:** Bachelor of International Security Studies, Australian National University.
 
