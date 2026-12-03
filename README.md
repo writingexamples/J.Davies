@@ -4,7 +4,7 @@
 
 <br>
 
-**Focus:** Security and Defence. Information integrity and disinformation.
+**Focus:** Security and defence. Information integrity and disinformation.
 
 **From 2027:** Bachelor of International Security Studies, Australian National University.
 
