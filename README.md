@@ -4,11 +4,11 @@
 
 <br>
 
-**2006 to 2026:** Digital strategy, written and visual communication, executive and stakeholder communications.
+**Focus:** Security and Defence. Information integrity and disinformation.
 
 **From 2027:** Bachelor of International Security Studies, Australian National University.
 
-**Areas of interest:** Security and Defence. Information integrity and disinformation.
+**2006 to 2026:** Digital strategy, written and visual communication, executive and stakeholder communications.
 
 <br>
 
