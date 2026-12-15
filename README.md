@@ -8,7 +8,7 @@
 
 **From 2027:** Bachelor of International Security Studies, Australian National University.
 
-**2003 to 2026:** Digital strategy, written and visual communication, executive and stakeholder communications.
+**2003 to 2026:** Digital and narrative strategy, long-form writing, executive and stakeholder communications.
 
 <br>
 
